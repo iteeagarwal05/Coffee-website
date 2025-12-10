@@ -1,2 +1,2 @@
-# Coffee-website
-A Responsive Coffee website using html,css,js
+# Cafe-website
+A Responsive Cafe website using html,css,js
